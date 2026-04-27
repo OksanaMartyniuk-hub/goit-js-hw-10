@@ -49,7 +49,7 @@ startBtn.addEventListener('click', () => {
 
     if (deltaTime <= 0) {
       clearInterval(timerId);
-      updateTimerDisplay(0, 0, 0, 0);
+      updateTimerDisplay({ days: 0, hours: 0, minutes: 0, seconds: 0 });
       datetimePicker.disabled = false;
       return;
     }
